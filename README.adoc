@@ -1,0 +1,66 @@
+= PerrysCore
+:toc:
+
+Shared code of my Fabric mods for Minecraft 26.3. Players install it together with the mods.
+
+== What's in it
+
+`ModRegistry`:: registers the content of one mod in its namespace: `id`, `item` (added to the mod's creative
+tab), `block` (a `BlockBuilder` that registers the block item too), `dataComponent` and `register` for anything
+else.
+`GameTests`:: helpers for client game tests (`step`, `check`, `player`, `origin`, `fill`, `holdItem`, `teleport`,
+`camera`, `hideHud`).
+`WikiScreenshots`:: screenshots for a mod's wiki, taken by its client game tests (`enabled`, `shot`).
+
+`GameTests` and `WikiScreenshots` are in their own jar (capability `space.perrys:PerrysCore-gametest`) and never
+part of the mod.
+
+[source,java]
+----
+public static final ModRegistry REGISTRY = new ModRegistry("examplemod", CreativeModeTabs.TOOLS_AND_UTILITIES);
+
+public static final Item WRENCH = REGISTRY.item("wrench", Item::new, p -> p.stacksTo(1));
+public static final Block MACHINE = REGISTRY.block("machine", Block::new)
+        .properties(p -> p.strength(1.5f))
+        .creativeTab(CreativeModeTabs.FUNCTIONAL_BLOCKS)
+        .register();
+----
+
+== Usage
+
+The Gradle plugin `space.perrys.mod` (from `PerrysModPlugin`) adds PerrysCore and its game test helpers to every
+mod. The mod only adds it to `depends` in its `fabric.mod.json`:
+
+[source,json]
+----
+"perryscore": ">=${core_version}"
+----
+
+== Requirements
+
+* Java 25 (e.g. Temurin)
+
+== Development
+
+[cols="1,2",options="header"]
+|===
+| Command | Description
+| `./gradlew build` | Build the mod and run the unit tests
+| `./gradlew runClientGameTest` | Run the client game tests in a real client
+| `./gradlew spotlessApply` | Format the code
+|===
+
+To try changes in a mod before releasing them, build the mod with `--include-build ../PerrysCore`.
+
+== Releasing
+
+. Raise `modVersion` in `gradle.properties` and commit.
+. Tag the commit with `v` and the version, e.g. `v1.0.1`, and push the tag.
+. The `Publish` workflow publishes PerrysCore to the `gh-pages` branch, which GitHub Pages serves as the Maven
+  repository.
+. Raise `CORE_VERSION` in `PerrysModPlugin` (or `perrysCoreVersion` in a mod's `gradle.properties`).
+. Upload the mod JAR from `build/libs/` to CurseForge.
+
+== License
+
+Apache License 2.0 – see link:LICENSE.txt[LICENSE.txt].

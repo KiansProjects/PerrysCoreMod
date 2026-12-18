@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "perryscore-gametest",
+  "version": "1.0.0",
+  "name": "PerrysCore Game Tests",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "space.perrys.core.gametest.TestContent"
+    ],
+    "fabric-client-gametest": [
+      "space.perrys.core.gametest.RegistryClientGameTest"
+    ]
+  },
+  "depends": {
+    "perryscore": "*"
+  }
+}

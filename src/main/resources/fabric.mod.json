@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "perryscore",
+  "version": "${version}",
+  "name": "PerrysCore",
+  "description": "Shared code of Perrys mods",
+  "authors": [
+    "Tabea",
+    "Kian"
+  ],
+  "contact": {},
+  "license": "Apache-2.0",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
