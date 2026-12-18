@@ -1,5 +1,5 @@
 plugins {
-    id("space.perrys.mod") version "1.1.0"
+    id("space.perrys.mod") version "1.2.0"
 }
 
 // Helpers for the client game tests of the mods (game test steps, wiki screenshots). They are published as their
