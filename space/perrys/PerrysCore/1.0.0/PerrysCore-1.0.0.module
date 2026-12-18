@@ -1,0 +1,179 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "space.perrys",
+    "module": "PerrysCore",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "PerrysCore-1.0.0.jar",
+          "url": "PerrysCore-1.0.0.jar",
+          "size": 7308,
+          "sha512": "2cb8621ccb096ba339030a96e590f781cc4245d8ebdbee45a6c5034ba1e8f535cffd22345c149e334cee3d345e05e20e0b20b2773e5124cb79d1168d07ec6fa5",
+          "sha256": "bc12f64e65c69e02440facc5770ced527bfdbacd6b1e67b448e24c3ea6d354a8",
+          "sha1": "0c65ddb1a62d76ff686bbf9b20034151bf622b18",
+          "md5": "1e53ba3e06bf4385b190b6e801195a91"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.166.2+26.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "PerrysCore-1.0.0.jar",
+          "url": "PerrysCore-1.0.0.jar",
+          "size": 7308,
+          "sha512": "2cb8621ccb096ba339030a96e590f781cc4245d8ebdbee45a6c5034ba1e8f535cffd22345c149e334cee3d345e05e20e0b20b2773e5124cb79d1168d07ec6fa5",
+          "sha256": "bc12f64e65c69e02440facc5770ced527bfdbacd6b1e67b448e24c3ea6d354a8",
+          "sha1": "0c65ddb1a62d76ff686bbf9b20034151bf622b18",
+          "md5": "1e53ba3e06bf4385b190b6e801195a91"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "PerrysCore-1.0.0-sources.jar",
+          "url": "PerrysCore-1.0.0-sources.jar",
+          "size": 4017,
+          "sha512": "a922a9cf3cd50d11c9c505ac018be537045a66e152b425526847014479007af6884863f1156d3d1edeaf93baef0f234d2b338d373d3f8ef560f960823ee0a048",
+          "sha256": "5ec5dd77bfcf66c6f759a90469c2b510510b2332ca7021c06df321ed7399e39b",
+          "sha1": "93dc6a104991d3c6bd4e1afbd7ff8724cfb220a4",
+          "md5": "8894d71911a460a9c78b9cf0b73af438"
+        }
+      ]
+    },
+    {
+      "name": "testkitSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "PerrysCore-1.0.0-gametest-sources.jar",
+          "url": "PerrysCore-1.0.0-gametest-sources.jar",
+          "size": 3004,
+          "sha512": "21eb9f86a94291681e4540d7247e0ae1d2085969dce1b16455eb16619afa8dba117e2fb3e67c9c2c83a4cdba1d494cad7e29109997e2454c861c715be74f88ae",
+          "sha256": "df20eba14ac4af22ee38d346e299e4a3b5c0c11fad50c3c6281c9b69b3b4a3a3",
+          "sha1": "67a265508505e0157e131bcce8c32cd077d041c8",
+          "md5": "c27d779ecd1fa1e39cd99be489b8f442"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "space.perrys",
+          "name": "PerrysCore-gametest",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "name": "testkitApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "PerrysCore-1.0.0-gametest.jar",
+          "url": "PerrysCore-1.0.0-gametest.jar",
+          "size": 5701,
+          "sha512": "4eb4e2c8ba084a8efcc2a240abca34ad6d942d9193f9c3b45114edb451b87f871382f8f92a436fa53222348b392040d495c6ce064273e9cfb0bda9fc4cc05230",
+          "sha256": "211e098d34d885f949491b207707bcdb67f8247e49922f843ffeb7d7358698da",
+          "sha1": "a9489398e310d8cca359af72d23b3ca5bed5bcd5",
+          "md5": "6a2092bad24af03404b634bd40e07a19"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "space.perrys",
+          "name": "PerrysCore-gametest",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "name": "testkitRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "PerrysCore-1.0.0-gametest.jar",
+          "url": "PerrysCore-1.0.0-gametest.jar",
+          "size": 5701,
+          "sha512": "4eb4e2c8ba084a8efcc2a240abca34ad6d942d9193f9c3b45114edb451b87f871382f8f92a436fa53222348b392040d495c6ce064273e9cfb0bda9fc4cc05230",
+          "sha256": "211e098d34d885f949491b207707bcdb67f8247e49922f843ffeb7d7358698da",
+          "sha1": "a9489398e310d8cca359af72d23b3ca5bed5bcd5",
+          "md5": "6a2092bad24af03404b634bd40e07a19"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "space.perrys",
+          "name": "PerrysCore-gametest",
+          "version": "1.0.0"
+        }
+      ]
+    }
+  ]
+}
