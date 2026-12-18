@@ -1,9 +1,9 @@
 plugins {
-    id("space.perrys.mod") version "1.2.0"
+    id("space.perrys.mod") version "1.3.0"
 }
 
 // Helpers for the client game tests of the mods (game test steps, wiki screenshots). They are published as their
-// own jar (capability space.perrys:PerrysCore-gametest), so they never end up in the mod players install.
+// own jar (capability space.perrys:PerrysCoreMod-gametest), so they never end up in the mod players install.
 val testkit: SourceSet by sourceSets.creating {
     compileClasspath += sourceSets.main.get().output + sourceSets["client"].output +
         sourceSets["client"].compileClasspath

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "perryscore",
   "version": "${version}",
-  "name": "PerrysCore",
+  "name": "PerrysCoreMod",
   "description": "Shared code of Perrys mods",
   "authors": [
     "Kian"

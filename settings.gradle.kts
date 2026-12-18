@@ -12,4 +12,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = "PerrysCore"
+rootProject.name = "PerrysCoreMod"

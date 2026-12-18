@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "perryscore-gametest",
   "version": "1.0.0",
-  "name": "PerrysCore Game Tests",
+  "name": "PerrysCoreMod Game Tests",
   "environment": "*",
   "entrypoints": {
     "main": [

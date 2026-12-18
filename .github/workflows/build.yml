@@ -25,7 +25,7 @@ jobs:
           path: build/reports/tests/
       - uses: actions/upload-artifact@v4
         with:
-          name: PerrysCore
+          name: PerrysCoreMod
           path: build/libs/
 
   client-game-tests:
