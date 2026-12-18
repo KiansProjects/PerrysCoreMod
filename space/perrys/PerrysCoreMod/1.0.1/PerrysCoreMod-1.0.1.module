@@ -1,0 +1,179 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "space.perrys",
+    "module": "PerrysCoreMod",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "PerrysCoreMod-1.0.1.jar",
+          "url": "PerrysCoreMod-1.0.1.jar",
+          "size": 7318,
+          "sha512": "b5e7418a8b47d2c58ee5bc2a57dad64f848d1246804016b3525b2d197074ee0aec1fb38a683154a999f18ba2e04095860254035e5596e873ae3e2bd9981d8544",
+          "sha256": "61c0c5b32d76dfd31132054173faebb11f43212d65ede6881856e4b4311da216",
+          "sha1": "e65189eb2c320c056f9ea134250a2a978bdbe37b",
+          "md5": "bb9eac828515c1faa42f4f44a05d6980"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.166.2+26.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "PerrysCoreMod-1.0.1.jar",
+          "url": "PerrysCoreMod-1.0.1.jar",
+          "size": 7318,
+          "sha512": "b5e7418a8b47d2c58ee5bc2a57dad64f848d1246804016b3525b2d197074ee0aec1fb38a683154a999f18ba2e04095860254035e5596e873ae3e2bd9981d8544",
+          "sha256": "61c0c5b32d76dfd31132054173faebb11f43212d65ede6881856e4b4311da216",
+          "sha1": "e65189eb2c320c056f9ea134250a2a978bdbe37b",
+          "md5": "bb9eac828515c1faa42f4f44a05d6980"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "PerrysCoreMod-1.0.1-sources.jar",
+          "url": "PerrysCoreMod-1.0.1-sources.jar",
+          "size": 4020,
+          "sha512": "7348622423084c659bad0bbb84585c5902e8559bf24a2cc1c137fd4b2f97329bacd202509d7a232be69a53d5636699ec4aa9abd54633447cde7617fbe43c5515",
+          "sha256": "f0a10478e3796ad10d3e310f81bef0bd521618b2987fe7acc45f32280579cf57",
+          "sha1": "5f6c3685fd0b90cda09d67325fa52959d06ce73b",
+          "md5": "e70858db16d5de162bfcc8c9e9417eb0"
+        }
+      ]
+    },
+    {
+      "name": "testkitSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "PerrysCoreMod-1.0.1-gametest-sources.jar",
+          "url": "PerrysCoreMod-1.0.1-gametest-sources.jar",
+          "size": 3004,
+          "sha512": "21eb9f86a94291681e4540d7247e0ae1d2085969dce1b16455eb16619afa8dba117e2fb3e67c9c2c83a4cdba1d494cad7e29109997e2454c861c715be74f88ae",
+          "sha256": "df20eba14ac4af22ee38d346e299e4a3b5c0c11fad50c3c6281c9b69b3b4a3a3",
+          "sha1": "67a265508505e0157e131bcce8c32cd077d041c8",
+          "md5": "c27d779ecd1fa1e39cd99be489b8f442"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "space.perrys",
+          "name": "PerrysCoreMod-gametest",
+          "version": "1.0.1"
+        }
+      ]
+    },
+    {
+      "name": "testkitApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "PerrysCoreMod-1.0.1-gametest.jar",
+          "url": "PerrysCoreMod-1.0.1-gametest.jar",
+          "size": 5701,
+          "sha512": "4eb4e2c8ba084a8efcc2a240abca34ad6d942d9193f9c3b45114edb451b87f871382f8f92a436fa53222348b392040d495c6ce064273e9cfb0bda9fc4cc05230",
+          "sha256": "211e098d34d885f949491b207707bcdb67f8247e49922f843ffeb7d7358698da",
+          "sha1": "a9489398e310d8cca359af72d23b3ca5bed5bcd5",
+          "md5": "6a2092bad24af03404b634bd40e07a19"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "space.perrys",
+          "name": "PerrysCoreMod-gametest",
+          "version": "1.0.1"
+        }
+      ]
+    },
+    {
+      "name": "testkitRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "PerrysCoreMod-1.0.1-gametest.jar",
+          "url": "PerrysCoreMod-1.0.1-gametest.jar",
+          "size": 5701,
+          "sha512": "4eb4e2c8ba084a8efcc2a240abca34ad6d942d9193f9c3b45114edb451b87f871382f8f92a436fa53222348b392040d495c6ce064273e9cfb0bda9fc4cc05230",
+          "sha256": "211e098d34d885f949491b207707bcdb67f8247e49922f843ffeb7d7358698da",
+          "sha1": "a9489398e310d8cca359af72d23b3ca5bed5bcd5",
+          "md5": "6a2092bad24af03404b634bd40e07a19"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "space.perrys",
+          "name": "PerrysCoreMod-gametest",
+          "version": "1.0.1"
+        }
+      ]
+    }
+  ]
+}
