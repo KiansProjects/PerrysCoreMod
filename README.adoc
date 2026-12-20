@@ -11,6 +11,9 @@ else.
 `GameTests`:: helpers for client game tests (`step`, `check`, `player`, `origin`, `fill`, `holdItem`, `teleport`,
 `camera`, `hideHud`).
 `WikiScreenshots`:: screenshots for a mod's wiki, taken by its client game tests (`enabled`, `shot`).
+`geo`:: round planets on Cubism's cubes: `GeoPoint` (latitude and longitude), `CubeProjection` (cube point ↔
+`GeoPoint`, gnomonic, north pole on the top face) and `GeoGrid` (values over a whole planet from an equirectangular
+16-bit or 8-bit grayscale png, sampled bilinearly).
 
 `GameTests` and `WikiScreenshots` are in their own jar (capability `space.perrys:PerrysCoreMod-gametest`) and never
 part of the mod.
